@@ -1,4 +1,4 @@
-package pet.projects.first;
+package pet.projects.reservationservice;
 
 import org.springframework.boot.SpringApplication;
 import org.springframework.boot.autoconfigure.SpringBootApplication;

@@ -1,4 +1,4 @@
-package pet.projects.first;
+package pet.projects.reservationservice;
 
 import org.junit.jupiter.api.Test;
 import org.springframework.boot.test.context.SpringBootTest;
