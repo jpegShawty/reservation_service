@@ -4,7 +4,7 @@ import jakarta.persistence.*;
 
 import java.time.LocalDate;
 
-//ReservationEntity - сущность Hibernate, позволяющая маппить Java объект в таблицу, ORM мапинг
+// ReservationEntity - сущность Hibernate, позволяющая маппить Java объект в таблицу, ORM мапинг
 // Грубо говоря - БДшная сущность, в отличие от Reservation
 @Table(name = "reservations")
 @Entity

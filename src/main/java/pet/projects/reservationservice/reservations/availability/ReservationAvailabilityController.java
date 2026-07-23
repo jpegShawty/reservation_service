@@ -2,12 +2,10 @@ package pet.projects.reservationservice.reservations.availability;
 
 import jakarta.validation.Valid;
 import org.slf4j.*;
-import org.springframework.http.HttpStatus;
 import org.springframework.http.ResponseEntity;
 import org.springframework.web.bind.annotation.PostMapping;
 import org.springframework.web.bind.annotation.RequestMapping;
 import org.springframework.web.bind.annotation.RestController;
-import pet.projects.reservationservice.reservations.ReservationService;
 
 @RestController
 @RequestMapping("/reservation/availability")
@@ -22,7 +20,7 @@ public class ReservationAvailabilityController {
 
     @PostMapping("/check")
     public ResponseEntity<CheckAvailabilityResponse> checkAvailability(
-            @Valid CheclAvailabilityRequest request)
+            @Valid CheckAvailabilityRequest request)
     {
 
         log.info("Check availability: request={}", request);

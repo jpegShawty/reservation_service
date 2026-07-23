@@ -4,7 +4,7 @@ import jakarta.validation.constraints.NotNull;
 
 import java.time.LocalDate;
 
-public record CheclAvailabilityRequest(
+public record CheckAvailabilityRequest(
         @NotNull
         Long roomId,
         @NotNull
